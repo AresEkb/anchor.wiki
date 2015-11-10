@@ -44,3 +44,10 @@ Run -> Run Configurations...
 9) Double click Performance.aird file, find diagram in "Representations..." subfolfer and open it:
 
 ![](https://habrastorage.org/files/fe2/63d/2a5/fe263d2a56534700a162d07518b7a308.png)
+
+
+# How to create Eclipse plugin
+
+If you don't want to run second instance of Eclipse each time, you can export the projects as jar-files
+
+![](https://habrastorage.org/files/3ab/d0e/401/3abd0e401e324747bb2ab7731b0b0602.png)

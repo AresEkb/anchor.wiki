@@ -1,10 +1,13 @@
 Full guide is available in Russian:
+
 http://habrahabr.ru/company/cit/blog/266433/
+
 http://habrahabr.ru/company/cit/blog/267335/
+
 
 Here is a short guide...
 
-1) Download, unpack and run Eclipse Modeling Tools https://eclipse.org/downloads/
+1) Download, unpack and run [Eclipse Modeling Tools](https://eclipse.org/downloads/)
 
 2) Install Sirius into Eclipse:
 
@@ -12,7 +15,7 @@ Select Help -> Install New Software...
 
 Click "Add..." button and specify location http://download.eclipse.org/sirius/updates/releases/3.0.0/mars
 
-You can specify a more recent version. The list of update sites is available [here](https://wiki.eclipse.org/Sirius/Update_Sites)
+You can specify a more recent version. The list of update sites is available [here](https://wiki.eclipse.org/Sirius/Update_Sites).
 
 Install at least this packages:
 

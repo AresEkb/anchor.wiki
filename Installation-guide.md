@@ -1,5 +1,3 @@
-Installation guide
-
 1) Download, unpack and run Eclipse Modeling Tools https://eclipse.org/downloads/
 
 2) Install Sirius into Eclipse:
@@ -7,7 +5,8 @@ Installation guide
 Select Help -> Install New Software...
 
 Click "Add..." button and specify location http://download.eclipse.org/sirius/updates/releases/3.0.0/mars
-You can specify a more recent version. The list of update sites is available here: https://wiki.eclipse.org/Sirius/Update_Sites
+
+You can specify a more recent version. The list of update sites is available [https://wiki.eclipse.org/Sirius/Update_Sites](here)
 
 Install at list this packages:
 

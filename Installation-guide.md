@@ -50,4 +50,10 @@ Run -> Run Configurations...
 
 If you don't want to run second instance of Eclipse each time, you can export the projects as jar-files
 
+File -> Export… -> Deployable plugin-ins and fragments
+
 ![](https://habrastorage.org/files/3ab/d0e/401/3abd0e401e324747bb2ab7731b0b0602.png)
+
+You can either select "Install into host. Repository". As result Anchor-plugin will be deployed into current workspace.
+
+Alternatively you can export jar-files into some folder and then manually copy them into $ECLIPSE_HOME/dropins folder.
